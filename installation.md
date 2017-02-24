@@ -4,7 +4,7 @@ The LocalCatalogManager is build as a complete stand-alone application. You'll n
 # Getting the software
 You can download our builds at the following locations. 
 
-- 0.2.2 [tar.gz](https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.2-beta/lcm-complete-0.2.2-bin.tar.gz)
+- 0.2.2 [tar.gz](https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.2-beta/lcm-complete-0.2.2-SNAPSHOT-bin.tar.gz)
 - 0.2.0 [tar.gz](https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.0-beta/lcm-complete-0.2.0-bin.tar.gz)
 
 # Installation
