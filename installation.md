@@ -4,6 +4,7 @@ The LocalCatalogManager is build as a complete stand-alone application. You'll n
 # Getting the software
 You can download our builds at the following locations. 
 
+- 0.2.2 [tar.gz](https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.2-beta/lcm-complete-0.2.2-bin.tar.gz)
 - 0.2.0 [tar.gz](https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.0-beta/lcm-complete-0.2.0-bin.tar.gz)
 
 # Installation
@@ -11,8 +12,8 @@ Since version 0.2 the LCM is packaged in as a tarball. Download your preferred v
 
 **Example** 
 ```
-   wget https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.0-beta/lcm-complete-0.2.0-bin.tar.gz
-   tar -xvzf lcm-complete-0.2.0-bin.tar.gz
+   wget https://github.com/KaveIO/LocalCatalogManager/releases/download/v0.2.0-beta/lcm-complete-0.2.2-bin.tar.gz
+   tar -xvzf lcm-complete-0.2.2-bin.tar.gz
 ```
 
 # Configuration
@@ -28,7 +29,7 @@ Configuration can be done through the **config/application.properties** file.
 In order to run the LCM you should have a couple certificates. The system is configurable to run without but this is not recommended. Run: 
 
 ```bash 
-   $ bin/setup_ssl.sh
+   $ bin/setup-ssl.sh
 ```
 
 To correctly generate and distribute a couple of self-signed certificates. 
