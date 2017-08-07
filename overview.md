@@ -18,6 +18,6 @@ To achieve this  the LocalCatalogManager use MetaData: "a set of data that descr
 
 ![LCM-overview](images/LCM-overview.png)
 
-To trigger a transfer you need  to execute several step.
+To trigger a transfer you need  to execute several steps.
 On the source LCM you need to create a storage, create a metadata and wait until metadata is enriched. On the destination LCM you need to create a storage, create definition of remote LCM and then trigger the transfer.
 
