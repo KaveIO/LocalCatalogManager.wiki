@@ -2,7 +2,7 @@
 The way we handle meta data is absolutely the heart of the LCM. We will basically use a NoSQL approach to this information because we strongly promote free usage of this system and we can't foresee the uses people we imagine for this system. However we will need to lay some groundwork to facilitate the core uses and basic state flow of the meta-data life cycle.
  
 ## Prerequisites 
-To understand how metadata works you will need to read also [this article](https://github.com/DataAnalyticsOrganization/LocalCatalogManager/wiki/Metadata-Data-URI). It describes data uri format.
+To understand how metadata works you will need to read also [this article](Metadata-Data-URI). It describes data uri format.
 
 ## Example meta-data
 The easiest way to explain what is in the meta-data is by showing what it could look like. However just giving a raw example of such content won't convey the complete message. The availability of specific meta-data will differ based on the aspect your are looking at. However this would be an example. 
