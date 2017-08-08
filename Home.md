@@ -1,7 +1,7 @@
 Welcome to the LocalCatalogManager wiki!
 
  - [Overview](overview)
- - [Installation](installation)
+ - [Installation & configuration](Installation)
  - [Usage](usage)
    - [api](usage-api)
 
