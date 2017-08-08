@@ -43,7 +43,7 @@ security.properties
 | ---------------------------- | ----------- | 
 |lcm.server.security.encryption.key| used to encrypt/decrypt LCM secret data like passwords. It must be 16 symbols long |
 |lcm.server.adminUser| username of master admin account| 
-|lcm.server.adminPassword=admin|password of master admin account. In future this field will be removed in security reasons| 
+|lcm.server.adminPassword| password of master admin account. In future this field will be removed in security reasons| 
 |lcm.server.security.keystore| path to the key store file i.e certificates/lcm-keystore.jks|
 |lcm.server.security.keystoreType| keystore type : JKS|
 |lcm.server.security.keystorePassword| keystore password |
@@ -63,8 +63,6 @@ security.properties
 |lcm.client.security.truststoreType|truststore type JKS|
 |lcm.client.unsafe | Default false, Disable client module SSL |
 
-Most of the above properties are generated during the ssl generation. [This article](Generate-SSL-security-files) explains how to generate SSL security files if this is needed.
-
 
 # SSL 
 In order to run the LCM you should have a couple certificates. The system is configurable to run without but this is not recommended. Run: 
@@ -72,6 +70,7 @@ In order to run the LCM you should have a couple certificates. The system is con
 ```bash 
    $ bin/setup-ssl.sh
 ```
+Note*: this script may be outdated in the moment when you run it.
 
 To correctly generate and distribute a couple of self-signed certificates. 
 
