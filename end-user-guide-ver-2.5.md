@@ -55,4 +55,4 @@ Once the transfer is triggered you would like to know what is the progress is
 1. Login in LCM UI.  
 2. Go to 'Transfer' tab  ->  select 'Monitor' sub-tab.
 
-In case of  FAILURE status you may need to check the logs.
+In case of  FAILURE status you may need to check the logs where you can find detailed information.
