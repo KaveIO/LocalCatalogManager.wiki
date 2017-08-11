@@ -12,7 +12,7 @@ It is supposed that LCM is installed and configured on the destination and sourc
 **1. Create a storage if it does not exists. How to create a storage? Follow bellow instructions**  
 1. Login in LCM UI.  
 2. Go  to 'Administration' - > 'Storage' tab -> Click on 'Create' button.  
-3. Fill  the form as [Storage description](Storage-description).
+3. Fill  the form as [storage description](storage-description-ver-2.5).
 
 **2. Create a metadata if it does not exists. How to create a metadata? Follow instructions below**  
 1. Login in LCM UI.  
@@ -27,7 +27,7 @@ For newly created metadata If 'dynamic.data' exists you can determinate that the
 **1. Create a storage if it does not exists. How to create a storage? Follow instructions below.**  
 1. Login in LCM UI.  
 2. Go  to 'Administration' - > 'Storage' tab -> Click on 'Create' button.  
-3. Fill  the form as [Storage description](Storage-description).
+3. Fill  the form as [storage description](storage-description-ver-2.5).
 
 **2. Create remote LCM if it does not exists. How to create a Set up remote LCM Data? Follow instructions below**  
 1. Login in LCM UI.  
