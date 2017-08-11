@@ -32,7 +32,7 @@ For newly created metadata If 'dynamic.data' exists you can determinate that the
 **2. Create remote LCM if it does not exists. How to create a Set up remote LCM Data? Follow instructions below**  
 1. Login in LCM UI.  
 2. Go  to 'Administration' - > 'Remote LCM' tab -> Click on 'Create' button.  
-3. Fill all the fields. You can get the values from the application.properties file of the remote LCM. Make sure that the  ports are open on the remote machine! Check the firewall and add the ports if needed.
+3. Fill all the fields. Check [Remote LCM object description](remote-lcm-ver-2.5). You can get the values from the application.properties file of the remote LCM. Make sure that the  ports are open on the remote machine! Check the firewall and add the ports if needed.
 
 
 **3. Trigger transfer.**  
