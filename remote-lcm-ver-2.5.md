@@ -17,4 +17,4 @@
 
 **port**: the port on which is setup LCM
 
-**status**: message contains the last accessibility status . Possible statused: INACCESSIBLE  + error message or ACCESSIBLE  in case the remote LCM was accessible during the last test
+**status**: message contains the last accessibility status . Possible statuses: INACCESSIBLE  + error message or ACCESSIBLE  in case the remote LCM was accessible during the last test. The value is automatically set when "test connection" is made. During the creation this field should not be filled.
