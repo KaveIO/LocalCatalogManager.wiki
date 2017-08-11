@@ -3,8 +3,8 @@
 This document  explains how to trigger data transfer.
 
 ## Prerequisites
-It is supposed that LCM is installed on the destination and source machines.How to install LCM?
-[Follow this instructions](installation)
+It is supposed that LCM is installed and configured on the destination and source machines.How to install LCM?
+[Follow this instructions](Installation&-configuration)
 
 
 ## How to transfer data 
@@ -17,7 +17,7 @@ It is supposed that LCM is installed on the destination and source machines.How 
 **2. Create a metadata if it does not exists. How to create a metadata? Follow instructions below**  
 1. Login in LCM UI.  
 2. Go  to 'Metadata' -> Click on 'Create' button.  
-3. Write the metadata according to [metadata description](meta-data). For version 0.2.3 and bellow  the body is plain Json. Since 0.2.4 the metadata form is divided by sections.
+3. Write the metadata according to [metadata description](metadata-description-ver-2.5). Since 0.2.4 the metadata form is divided by sections.
 
 **3. Wait until the metadata is enriched(there should be force enrichment button in future).**  
 For newly created metadata If 'dynamic.data' exists you can determinate that the metadata is enriched. 
