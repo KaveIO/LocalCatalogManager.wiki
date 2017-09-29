@@ -18,8 +18,8 @@
    },
    "status" : "ACCESIBLE:OK."
    "credentials":{  
-      "aws-access-key":"9843843jkdhgdedeiurege",
-      "aws-secret-access-key": "your-key-here489236749674829"
+      "aws-access-key":"your-acess-key-here",
+      "aws-secret-access-key": "your-secret-key-here"
    }
 }
 
